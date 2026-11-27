@@ -6,10 +6,18 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const d = JSON.parse(fs.readFileSync(path.join(root, "lib/content.json"), "utf8"));
-const OUT = process.argv[2] || path.join(root, "deliverables/portfolio.pptx");
+const outputArg = process.argv[2] || "deliverables/portfolio.pptx";
+const OUT = path.isAbsolute(outputArg) ? outputArg : path.join(root, outputArg);
 const SHOW_PHONE = process.argv[3] === "phone";
-const img = (p) => path.join(root, "public", p);
+const publicDir = path.join(root, "public");
+const img = (p) => {
+  const imagePath = path.join(publicDir, String(p).replace(/^[/\\]+/, ""));
+  if (!fs.existsSync(imagePath)) throw new Error(`PPT image file not found: ${imagePath}`);
+  return imagePath;
+};
 const pf = d.profile;
+
+fs.mkdirSync(path.dirname(OUT), { recursive: true });
 
 const C = { bg: "F7F8FB", alt: "EEF1F7", ink: "141824", ink2: "454C5E", ink3: "858C9E", line: "DFE3EC", acc: "2F6FED", accInk: "1D4FC4", accSoft: "E3ECFF", navy: "172036", white: "FFFFFF", light: "9CC0FF", mute: "C3CBE0" };
 const F = process.env.PPT_FONT || "Malgun Gothic";
@@ -82,7 +90,7 @@ function diagram(s, dg, x, y, w, h) {
   s.addText([{ text: l1, options: { color: C.white, breakLine: true } }, { text: l2, options: { color: C.light } }], { x: M, y: 2.3, w: 6.6, h: 1.4, fontFace: F, fontSize: 27, bold: true, margin: 0, valign: "top" });
   s.addText([{ text: pf.name + "  ", options: { fontSize: 24, bold: true, color: C.white } }, { text: pf.role, options: { fontSize: 11, color: C.mute } }], { x: M, y: 4.1, w: 6.6, h: 0.6, fontFace: F, margin: 0 });
   s.addText(pf.keywords.join("   ·   "), { x: M, y: 4.85, w: 6.6, h: 0.3, fontFace: F, fontSize: 10, color: C.mute, margin: 0 });
-  s.addImage({ path: img("/img/hero.jpg"), x: 7.3, y: 0, w: 6.033, h: 7.5, sizing: { type: "cover", w: 6.033, h: 7.5 } });
+  s.addImage({ path: img("/img/hero.png"), x: 7.3, y: 0, w: 6.033, h: 7.5, sizing: { type: "cover", w: 6.033, h: 7.5 } });
 }
 
 /* 2. PROFILE */
@@ -154,6 +162,7 @@ function diagram(s, dg, x, y, w, h) {
 
 /* 4-7. PROJECTS */
 d.projects.forEach((pr, i) => {
+  const projectImages = (pr.images?.length ? pr.images : [`/img/cover-${pr.id}.jpg`]).map(img);
   const s = base();
   head(s, pr.highlight, `${pr.title} — ${pr.subtitle}`, String(i + 1).padStart(2, "0"));
   const LW = 4.7, X = M + LW + 0.3, RW = W - M - X;
@@ -169,7 +178,7 @@ d.projects.forEach((pr, i) => {
   card(s, M, 2.85, LW, 1.15);
   label(s, "배경", M + 0.18, 2.97, LW - 0.36);
   s.addText(pr.problem, { x: M + 0.18, y: 3.25, w: LW - 0.36, h: 0.7, fontFace: F, fontSize: 10, color: C.ink2, valign: "top", margin: 0 });
-  s.addImage({ path: img(`/img/cover-${pr.id}.jpg`), x: M, y: 4.15, w: LW, h: 2.75, sizing: { type: "cover", w: LW, h: 2.75 } });
+  s.addImage({ path: projectImages[0], x: M, y: 4.15, w: LW, h: 2.75, sizing: { type: "cover", w: LW, h: 2.75 } });
 
   const dgH = pr.diagram.cols.some((c) => c.length > 1) ? 1.9 : 1.45;
   diagram(s, pr.diagram, X, 1.45, RW, dgH);
@@ -183,6 +192,39 @@ d.projects.forEach((pr, i) => {
     card(s, x, 6.4, stw, 0.5);
     s.addText([{ text: `${k + 1}  `, options: { bold: true, color: C.acc } }, { text: st, options: { bold: true, color: C.ink } }], { x: x + 0.1, y: 6.4, w: stw - 0.2, h: 0.5, fontFace: F, fontSize: 9, valign: "middle", margin: 0 });
   });
+
+  const additionalImages = projectImages.slice(1);
+  for (let offset = 0; offset < additionalImages.length; offset += 4) {
+    const galleryImages = additionalImages.slice(offset, offset + 4);
+    const gallerySlide = base();
+    head(gallerySlide, pr.highlight, `${pr.title} — 추가 화면`);
+
+    const columns = galleryImages.length === 1 ? 1 : 2;
+    const rows = Math.ceil(galleryImages.length / columns);
+    const gridW = columns === 1 ? 8.8 : W - 2 * M;
+    const gridH = 5.35;
+    const gap = 0.18;
+    const cellW = (gridW - gap * (columns - 1)) / columns;
+    const cellH = (gridH - gap * (rows - 1)) / rows;
+    const gridX = (W - gridW) / 2;
+
+    galleryImages.forEach((imagePath, imageIndex) => {
+      const column = imageIndex % columns;
+      const row = Math.floor(imageIndex / columns);
+      const x = gridX + column * (cellW + gap);
+      const y = 1.45 + row * (cellH + gap);
+      card(gallerySlide, x, y, cellW, cellH);
+      label(gallerySlide, `이미지 ${offset + imageIndex + 2}`, x + 0.15, y + 0.08, cellW - 0.3);
+      gallerySlide.addImage({
+        path: imagePath,
+        x: x + 0.12,
+        y: y + 0.38,
+        w: cellW - 0.24,
+        h: cellH - 0.5,
+        sizing: { type: "contain", w: cellW - 0.24, h: cellH - 0.5 },
+      });
+    });
+  }
 });
 
 /* 8. OPS + SKILLS */
