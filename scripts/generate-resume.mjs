@@ -129,6 +129,11 @@ if (!template.includes("<body>") || !template.includes("</body>")) {
 
 const output = template
   .replace("{{RESUME_TITLE}}", `${html(profile.name)} 이력서`)
+  .replace("{{OG_SITE_NAME}}", html(profile.name))
+  .replace("{{OG_TITLE}}", html(`${profile.name} | ${resume.roleLine}`))
+  .replace("{{OG_DESCRIPTION}}", html(profile.summary))
+  .replaceAll("{{OG_IMAGE}}", html(resume.ogImage))
+  .replace("{{OG_IMAGE_ALT}}", html(`${profile.name} 포트폴리오 대표 이미지`))
   .replace(/<body>[\s\S]*<\/body>/, `<body>${body}\n</body>`);
 
 fs.writeFileSync(path.join(root, "index.html"), output, "utf8");

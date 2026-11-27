@@ -22,6 +22,8 @@
     "github": "https://kb-ahn.github.io",
     "photo": "assets-src/profile-pic.png",
     "portfolioPdf": "/public/kban_portfolio.pdf",
+    "siteUrl": "https://kb-ahn.github.io",
+    "ogImage": "https://kb-ahn.github.io/public/img/hero.png",
     "employer": "㈜커리어넷",
     "experienceStart": "2023-09-11",
     "developmentStart": "2024-07-01",
