@@ -10,7 +10,7 @@ export default function Home() {
       <header className="nav">
         <div className="wrap nav-inner">
           <a href="#top" className="logo">
-            안기배<span>.</span>
+            KB AN<span>.</span>
           </a>
           <nav>
             <a href="#why">Strengths</a>

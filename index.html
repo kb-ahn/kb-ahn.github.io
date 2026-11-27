@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <meta charset="utf-8">
+  <title>안기배 이력서</title>
+  <style>
+    :root {
+      --ink: #1b1f24;
+      --sub: #4a515b;
+      --mute: #6b737d;
+      --line: #d9dde3;
+      --acc: #2c4a7a;
+      --paper: #fff;
+      --canvas: #f2f4f7;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
+    body {
+      margin: 0;
+      min-height: 100%;
+    }
+
+    html {
+      background: var(--canvas);
+    }
+
+    body {
+      background: var(--canvas);
+      font-family: 'Pretendard', 'Malgun Gothic', sans-serif;
+      color: var(--ink);
+      font-size: 10pt;
+      line-height: 1.55;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+      word-break: keep-all;
+    }
+
+    .page {
+      width: min(100%, 210mm);
+      min-height: 297mm;
+      margin: 32px auto;
+      padding: 13mm 14mm;
+      background: var(--paper);
+      box-shadow: 0 12px 40px rgba(23, 34, 51, .12);
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 1px solid #b8bec6;
+    }
+
+    b {
+      font-weight: 700;
+    }
+
+    .chk {
+      background: #fff1a8;
+      color: #5c4a00;
+      font-size: 8.2pt;
+      font-weight: 600;
+      padding: 0 3px;
+      border-radius: 2px;
+    }
+
+    header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .header-info {
+      min-width: 0;
+    }
+
+    .name {
+      font-size: 23pt;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .role {
+      font-size: 11.5pt;
+      font-weight: 700;
+      color: var(--acc);
+      margin: 4px 0 2px;
+    }
+
+    .role2 {
+      font-size: 9.2pt;
+      color: var(--sub);
+      margin-bottom: 7px;
+    }
+
+    .contact {
+      font-size: 9pt;
+      color: var(--sub);
+      line-height: 1.7;
+    }
+
+    .contact span+span::before {
+      content: "·";
+      margin: 0 7px;
+      color: #aab0b8;
+    }
+
+    .photo {
+      display: block;
+      flex: 0 0 23mm;
+      width: 23mm;
+      height: 31mm;
+      object-fit: cover;
+      border: 1px solid var(--line);
+    }
+
+    .portfolio-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 7px;
+      padding: 7px 12px;
+      border: 1px solid var(--acc);
+      border-radius: 6px;
+      background: var(--acc);
+      color: #fff;
+      font-size: 9pt;
+      font-weight: 700;
+      transition: background .15s ease, transform .15s ease;
+    }
+
+    .portfolio-button:hover {
+      background: #203a64;
+      transform: translateY(-1px);
+    }
+
+    section {
+      margin-top: 13px;
+    }
+
+    h2 {
+      font-size: 11.5pt;
+      font-weight: 800;
+      margin: 0 0 7px;
+      padding-bottom: 3px;
+      border-bottom: 1px solid var(--line);
+      break-after: avoid;
+    }
+
+    p {
+      margin: 0 0 3px;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: 22mm 1fr;
+      gap: 2px 10px;
+    }
+
+    .skills dt {
+      font-weight: 700;
+    }
+
+    .skills dd {
+      margin: 0;
+    }
+
+    .career {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 2px 10px;
+    }
+
+    .proj {
+      padding: 8px 0 9px;
+      border-bottom: 1px solid #eceef1;
+      break-inside: avoid;
+    }
+
+    .proj:last-child {
+      border-bottom: none;
+    }
+
+    .ph {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .pt {
+      font-size: 10.4pt;
+      font-weight: 700;
+    }
+
+    .pd {
+      font-size: 9pt;
+      color: var(--sub);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .pm {
+      color: var(--sub);
+      font-size: 9pt;
+      margin-top: 1px;
+    }
+
+    ul {
+      margin: 5px 0 0;
+      padding-left: 15px;
+    }
+
+    li {
+      margin-bottom: 2px;
+    }
+
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 2px 0;
+    }
+
+    .two {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0 18px;
+    }
+
+    @media (max-width:700px) {
+      .page {
+        width: 100%;
+        min-height: 100vh;
+        margin: 0;
+        padding: 28px clamp(18px, 5vw, 32px) 40px;
+        box-shadow: none;
+      }
+
+      body {
+        font-size: 10pt;
+      }
+
+      header {
+        gap: 12px;
+      }
+
+      .photo {
+        flex-basis: 20mm;
+        width: 20mm;
+        height: 27mm;
+      }
+
+      .name {
+        font-size: 21pt;
+      }
+
+      .role {
+        font-size: 10.5pt;
+      }
+
+      .role2 {
+        font-size: 9pt;
+      }
+
+      .skills {
+        grid-template-columns: 20mm minmax(0, 1fr);
+        gap: 3px 8px;
+      }
+
+      .two {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .ph {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 1px;
+      }
+
+      .pd {
+        white-space: normal;
+      }
+
+      .row {
+        align-items: flex-start;
+      }
+    }
+
+    @media (max-width:420px) {
+      .page {
+        padding: 22px 16px 32px;
+      }
+
+      header {
+        gap: 9px;
+      }
+
+      .photo {
+        flex-basis: 18mm;
+        width: 18mm;
+        height: 25mm;
+      }
+
+      .role2 {
+        line-height: 1.45;
+      }
+
+      .contact span+span::before {
+        margin: 0 4px;
+      }
+
+      .career {
+        grid-template-columns: 1fr;
+      }
+
+      .career .pd {
+        margin-top: 2px;
+      }
+
+      .row {
+        flex-direction: column;
+        gap: 0;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+
+      html,
+      body {
+        width: 210mm;
+        background: #fff;
+      }
+
+      .page {
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        padding: 13mm 14mm;
+        box-shadow: none;
+      }
+
+      .portfolio-button {
+        color: #fff !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <header>
+      <div class="header-info">
+        <div class="name">안기배</div>
+        <div class="role">프론트엔드 중심 풀스택 개발자 · React · TypeScript</div>
+        <div class="role2">산업디자인공학 전공 · 디자인 자격 4종 · 총 경력 <span data-tenure="2023-09-11">00년 00개월</span> · 웹 개발 <span data-tenure="2024-07-01">00년 00개월</span></div>
+        <div class="contact">
+          <span>010-4966-5507</span><span><a href="mailto:gibs5206@gmail.com">gibs5206@gmail.com</a></span><span><a href="https://kb-ahn.github.io" target="_blank" rel="noopener">kb-ahn.github.io</a></span><br>
+          <a class="portfolio-button" href="/public/kban_portfolio.pdf" target="_blank" rel="noopener">포트폴리오 PDF 보기</a>
+        </div>
+      </div>
+      <img class="photo" src="assets-src/profile-pic.png" alt="안기배 증명사진">
+    </header>
+
+    <section>
+      <h2>소개</h2>
+      <p>디자인 전공을 바탕으로 개발 직무로 전환한 풀스택 개발자입니다. 화면을 사용자 입장에서 먼저 보고, 디자이너·기획자와 같은 언어로 요구사항을 맞춘 뒤, 프론트엔드부터 데이터베이스·배포까지 구현합니다.</p>
+      <p>산업디자인을 전공하고 그래픽·웹디자인 자격을 취득한 뒤 개발자로 전환했습니다. 채용솔루션을 약 2.5년간 운영하며 현업 사용자의 업무 흐름을 익혔고, 퍼블리싱된 화면을 React 컴포넌트로 옮기는 일부터 NestJS·PostgreSQL 백엔드와 배포까지 혼자 완성해 봤습니다.</p>
+    </section>
+
+    <section>
+      <h2>기술</h2>
+      <dl class="skills">
+        <dt>Frontend</dt><dd>React, TypeScript, JavaScript, HTML/CSS, Tailwind CSS, jQuery</dd>
+        <dt>Backend</dt><dd>NestJS, Node.js, PostgreSQL, MSSQL, Classic ASP</dd>
+        <dt>Infra·Tools</dt><dd>Nginx, IIS (URL Rewrite), Object Storage, Git, Codex(AI 코딩 도구)</dd>
+        <dt>Design</dt><dd>산업디자인, Photoshop, Illustrator, Figma (디자이너·기획자와 협업)</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>경력</h2>
+      <div class="career">
+        <div><b>㈜ 커리어넷 연구소 · 선임연구원</b> · 백엔드/서버 개발</div>
+        <div class="pd">2023.09 ~ 현재 · 총 <span data-tenure="2023-09-11">00년 00개월</span></div>
+      </div>
+      <p class="pm" style="margin-top:3px">2023.09–2024.02 콘텐츠 마케팅(마크업·SEO) · 2024.07–현재 웹 개발 (<span data-tenure="2024-07-01">00년 00개월</span>)</p>
+    </section>
+
+    <section>
+      <h2>프로젝트</h2>
+      
+      <div class="proj">
+        <div class="ph">
+          <div class="pt">면접시스템 신규 개발</div>
+          <div class="pd">2026.05 ~ 2026.08 (약 3개월) · 단독 개발</div>
+        </div>
+        <div class="pm">㈜커리어넷 · 기존 시스템 분석, 시스템 구조 · DB 설계, 백엔드 · 프론트엔드 개발, 배포 환경 구축 · NestJS, React, TypeScript, PostgreSQL, Nginx, Git, Codex</div>
+        <ul><li>기존 채용솔루션 안의 면접 기능을 분석해, 독립적으로 운영할 수 있는 신규 면접 서비스로 다시 설계</li><li>유지보수 과정에서 파악한 업무 흐름을 바탕으로 신규 면접 서비스의 사용자 흐름과 화면 구성을 설계</li><li>PostgreSQL 데이터베이스 설계, NestJS 백엔드와 React·TypeScript 프론트엔드 개발, Nginx 배포 환경 구축</li><li>AI 코딩 도구(Codex)를 코드 작성 보조와 오류 분석에 활용하고, 설계와 핵심 로직은 직접 수행</li></ul>
+      </div>
+
+      <div class="proj">
+        <div class="ph">
+          <div class="pt">SaaS형 채용솔루션 개발</div>
+          <div class="pd">2025.11 ~ 2026.05 (약 7개월) · 개발 2 · 기획/디자인 1 · 퍼블리싱 1</div>
+        </div>
+        <div class="pm">㈜커리어넷 · 기존 채용솔루션 분석 및 SaaS 서비스 구조 구현 · Classic ASP, IIS, IIS URL Rewrite, MSSQL, Object Storage</div>
+        <ul><li>기관별로 따로 운영하던 채용솔루션을 여러 고객사가 함께 쓰는 SaaS형 서비스로 전환</li><li>IIS URL Rewrite로 URL 경로에 따라 고객사별 요청을 나누는 구조 구현</li><li>MSSQL에서 고객사 식별값으로 데이터를 구분하는 멀티테넌트 구조 적용</li><li>Object Storage를 연동해 이력서·첨부파일 저장 환경 구성</li><li>기관별 로고·회사소개·홈 배너를 편집하는 사이트 설정 백엔드 기능을 구현해 기관별 맞춤 구성을 지원 (화면 퍼블리싱은 퍼블리셔 담당)</li></ul>
+      </div>
+
+      <div class="proj">
+        <div class="ph">
+          <div class="pt">인재채움뱅크 관리자 시스템 언어 컨버전</div>
+          <div class="pd">2025.07 ~ 2025.11 (약 4개월) · 개발 2 · 기획 1 · 퍼블리싱 1</div>
+        </div>
+        <div class="pm">㈜커리어넷 · 레거시 소스 분석, NestJS API 개발, React 프론트엔드 구현 · NestJS, React, TypeScript, MSSQL</div>
+        <ul><li>Classic ASP와 .NET 관리자 시스템의 소스를 분석해 업무 흐름과 데이터 처리 구조를 파악하고 React·NestJS 기반으로 전환</li><li>NestJS 백엔드 API를 개발하고 MSSQL과 연동했으며, 공통 로직을 common 모듈로 분리해 재사용</li><li>약 25개 관리자 페이지의 기능을 구현하고, 공통 React 컴포넌트를 분리해 각 페이지에서 재사용하며 API 연결</li><li>오픈소스 에디터를 관리자 페이지에 연동해 공지사항 등의 마크업·HTML을 직접 수정할 수 있도록 구현</li></ul>
+      </div>
+
+      <div class="proj">
+        <div class="ph">
+          <div class="pt">AI 직무역량검사 평가 페이지 · 커뮤니티 사이트</div>
+          <div class="pd">2024.12 ~ 2025.03 (약 4개월) · 개발 2 · 기획 1 · 디자인 1</div>
+        </div>
+        <div class="pm">㈜커리어넷 · 웹 개발, 사이트 유지보수 · 운영 · Classic ASP, IIS, MSSQL</div>
+        <ul><li>외부 AI 직무역량검사 솔루션을 API로 연동해 웹사이트에서 평가 기능을 이용할 수 있도록 구현</li><li>커뮤니티와 직무역량검사 소개 페이지의 초기 마크업을 직접 구현</li><li>12개 지사별 접근 권한을 분리해 회원을 관리하고, 지사별 운영을 지원</li></ul>
+      </div>
+      
+      <div class="proj">
+        <div class="ph">
+          <div class="pt">기관별 채용솔루션 운영 · 유지보수</div>
+          <div class="pd">2023.09 ~ 현재 · 상시 담당 · 상시 담당</div>
+        </div>
+        <div class="pm">㈜커리어넷 · 웹 개발·운영 · Classic ASP, IIS, MSSQL, JavaScript, jQuery</div>
+        <ul><li>현재 27개 기관의 입찰형 채용대행 사이트를 운영·커스터마이징하고 오류 대응과 유지보수를 수행 (동시 운영 최대 5~7개 기관)</li><li>SQL 쿼리와 데이터 처리 로직 개선, 사용자 인증·세션·스케줄러 유지보수, 오류 분석과 수정</li></ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>학력 · 자격</h2>
+      <div class="row">
+        <div><b>한국산업기술대학교 산업디자인공학과 졸업</b> · 4년제 · 학점 3.44 / 4.5 · 졸업작품: 골프 1인 모빌리티 기획 및 디자인</div>
+        <div class="pd">2017.03 ~ 2023.02</div>
+      </div>
+      <div class="two" style="margin-top:4px">
+        <div class="row"><div>웹디자인개발기능사 · 한국산업인력공단</div><div class="pd">2023.09</div></div>
+        <div class="row"><div>GTQ(그래픽기술자격) 1급 · 한국생산성본부</div><div class="pd">2023.01</div></div>
+        <div class="row"><div>컴퓨터그래픽기능사 · 한국산업인력공단</div><div class="pd">2022.04</div></div>
+        <div class="row"><div>TOEIC 890 · 영어</div><div class="pd">2022.04</div></div>
+        <div class="row"><div>CE교과 우수성적 시흥시의회의장상 · 한국산업기술대학교</div><div class="pd">2021.11</div></div>
+        <div class="row"><div>GTQi(그래픽기술자격 일러스트) 1급 · 한국생산성본부</div><div class="pd">2021.03</div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>기타</h2>
+      <div class="row"><div><b>와이엠에스닷코 · 인턴</b> · 국민취업지원제도 일경험 프로그램 — 개발 강의 영상 편집, 홍보영상 · 바우처 사업 지원영상 기획 · 촬영 · 편집</div><div class="pd">2023.02 ~ 2023.05</div></div>
+      <div class="row"><div>병역 · 육군 병장 만기전역 (2018.09 ~ 2020.04)</div></div>
+    </section>
+  </main>
+  <script>
+    (() => {
+      const today = new Date();
+      document.querySelectorAll('[data-tenure]').forEach((element) => {
+        const [year, month, day] = element.dataset.tenure.split('-').map(Number);
+        let months = (today.getFullYear() - year) * 12 + (today.getMonth() + 1 - month);
+        if (today.getDate() < day) months -= 1;
+        months = Math.max(0, months);
+        const years = Math.floor(months / 12);
+        const remainingMonths = months % 12;
+        element.textContent = `${years}년 ${String(remainingMonths).padStart(2, '0')}개월`;
+      });
+    })();
+  </script>
+</body>
+
+</html>
