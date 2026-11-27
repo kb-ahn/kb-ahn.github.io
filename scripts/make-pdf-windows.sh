@@ -24,7 +24,7 @@ kill_port
 
 # Next.js 빌드
 echo "Next.js 빌드 시작..."
-if [[ "$1" == "phone" ]]; then SHOW_PHONE=1 npx next build; else npx next build; fi
+if [[ "$2" == "phone" ]]; then SHOW_PHONE=1 npx next build; else npx next build; fi
 
 # Next.js 서버 실행
 echo "PDF 생성용 서버 시작..."

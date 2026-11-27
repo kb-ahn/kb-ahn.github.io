@@ -1,5 +1,6 @@
 import data from "@/lib/content.json";
 import Diagram from "@/components/Diagram";
+import ProjectImageSlider from "@/components/ProjectImageSlider";
 
 export default function Home() {
   const p = data.profile;
@@ -139,9 +140,7 @@ export default function Home() {
                       ))}
                     </ul>
                   </div>
-                  <div className="cover">
-                    <img src={`/img/cover-${pr.id}.jpg`} alt={`${pr.title} 일러스트`} />
-                  </div>
+                  <ProjectImageSlider images={pr.images} title={pr.title} />
                 </div>
 
                 <Diagram d={pr.diagram} />
@@ -157,7 +156,7 @@ export default function Home() {
                     </ol>
                   </div>
                   <div className="block wide">
-                    <h4>한 일</h4>
+                    <h4>담당 업무</h4>
                     <ul className="process">
                       {pr.points.map((s) => (
                         <li key={s}>{s}</li>
@@ -250,7 +249,7 @@ export default function Home() {
         </section>
       </main>
       <footer className="footer">
-        <div className="wrap">© 2026 안기배 · KiBe An · 프로젝트 이미지는 이해를 돕기 위한 일러스트입니다.</div>
+        <div className="wrap">© 2026 안기배 · KiBe An · 프로젝트 이미지는 이해를 돕기 위한 실제 서비스의 테스트 화면 캡쳐입니다. 정보보호를 위해 블러처리 하였습니다.</div>
       </footer>
     </>
   );

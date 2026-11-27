@@ -62,6 +62,7 @@
   "projects": [
     {
       "id": "interview",
+      "images": ["/img/cover-interview-1.png","/img/cover-interview-2.png","/img/cover-interview-3.png","/img/cover-interview-4.png","/img/cover-interview-5.png"],
       "title": "면접시스템 신규 개발",
       "subtitle": "채용솔루션에 종속된 면접 기능을 독립형 서비스로",
       "period": "2026.05 ~ 2026.08 (약 3개월)",
@@ -84,7 +85,7 @@
         "신규 서비스의 시스템 구조와 PostgreSQL 데이터베이스 설계",
         "NestJS 백엔드 + React · TypeScript 프론트엔드 개발",
         "Nginx 기반 웹 서비스 환경 구성 및 배포 환경 구축",
-        "Codex(AI 개발 도구)로 코드 작성 · 오류 분석 · 개선 → 1인 개발 생산성 확보"
+        "AI 코딩 도구(Codex)를 활용하여 코드 작성 보조 · 오류 분석 · 개선 → 1인 개발 생산성 확보"
       ],
       "diagram": {
         "caption": "시스템 구성",
@@ -133,6 +134,7 @@
     },
     {
       "id": "saas",
+      "images": ["/img/cover-saas-1.png", "/img/cover-saas-2.png", "/img/cover-saas-3.png", "/img/cover-saas-4.png", "/img/cover-saas-5.png"],
       "title": "SaaS형 채용솔루션 개발",
       "subtitle": "기관별 설치형 솔루션을 여러 고객사가 함께 쓰는 SaaS로",
       "period": "2025.11 ~ 2026.05 (약 7개월)",
@@ -177,7 +179,8 @@
           [
             {
               "t": "Classic ASP",
-              "s": "공통 채용 애플리케이션"
+              "s": "공통 채용 애플리케이션",
+              "hl": true
             }
           ],
           [
@@ -204,6 +207,7 @@
     },
     {
       "id": "conversion",
+      "images": ["/img/cover-conversion-1.png","/img/cover-conversion-2.png","/img/cover-conversion-3.png","/img/cover-conversion-4.png","/img/cover-conversion-5.png"],
       "title": "인재채움뱅크 관리자 시스템 언어 컨버전",
       "subtitle": "Classic ASP · .NET 관리자 → NestJS · React",
       "period": "2025.07 ~ 2025.11 (약 4개월)",
@@ -255,7 +259,8 @@
           [
             {
               "t": "MSSQL",
-              "s": "기존 데이터베이스 연동"
+              "s": "기존 데이터베이스 연동",
+              "hl": true
             }
           ]
         ]
@@ -270,6 +275,7 @@
     },
     {
       "id": "aitest",
+      "images": ["/img/cover-aitest-1.png", "/img/cover-aitest-2.png"],
       "title": "AI 직무역량검사 평가 페이지 · 커뮤니티 사이트",
       "subtitle": "단일 페이지 서비스를 독립 웹사이트로 확장",
       "period": "2024.12 ~ 2025.03 (약 4개월)",
@@ -311,7 +317,8 @@
             },
             {
               "t": "커뮤니티",
-              "s": "이용자 소통"
+              "s": "이용자 소통",
+              "hl": true
             }
           ],
           [

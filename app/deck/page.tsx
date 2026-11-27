@@ -156,12 +156,12 @@ export default function Deck() {
                 <p className="lbl">배경</p>
                 <p>{pr.problem}</p>
               </div>
-              <img className="pj-img" src={`/img/cover-${pr.id}.jpg`} alt="" />
+              <img className="pj-img" src={pr.images[0]} alt={`${pr.title} 대표 이미지`} />
             </div>
             <div className="pj-r">
               <Diagram d={pr.diagram} compact />
               <div className="box grow">
-                <p className="lbl">한 일</p>
+                <p className="lbl">담당 업무</p>
                 <ul className="sq">
                   {pr.points.map((s) => (
                     <li key={s}>{s}</li>
@@ -220,7 +220,7 @@ export default function Deck() {
           {showPhone && <span>☎ {p.phone}</span>}
         </div>
         <p className="close-name">
-          {p.name} · {p.nameEn} · 프로젝트 이미지는 이해를 돕기 위한 일러스트입니다.
+          {p.name} · {p.nameEn} · 프로젝트 이미지는 이해를 돕기 위한 실제 서비스의 테스트 화면 캡쳐입니다. 정보보호를 위해 블러처리 하였습니다.
         </p>
       </section>
     </div>
