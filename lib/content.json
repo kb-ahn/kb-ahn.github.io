@@ -1,540 +1,573 @@
 {
-  "profile": {
-    "name": "안기배",
-    "nameEn": "KIBE AN",
-    "initials": "KB",
-    "role": "UI/UX를 이해하는 풀스택 개발자",
-    "roleSub": "Design-minded Full-stack Developer · React / NestJS",
-    "email": "gibs5206@gmail.com",
-    "phone": "010-4966-5507",
-    "heroCopy": "디자이너의 눈으로 화면을 보고,\n개발자의 손으로 끝까지 만듭니다",
-    "heroLead": "산업디자인을 전공하고 그래픽·웹디자인 자격을 취득한 뒤 개발자로 전환했습니다. 채용솔루션을 약 2.5년간 운영하며 현업 사용자의 업무 흐름을 익혔고, 퍼블리싱된 화면을 React 컴포넌트로 옮기는 일부터 NestJS·PostgreSQL 백엔드와 배포까지 혼자 완성해 봤습니다.",
-    "keywords": [
-      "디자인 전공 · UI/UX 이해",
-      "React · TypeScript",
-      "NestJS · SQL",
-      "디자이너 · 기획자 협업"
+    "profile": {
+        "name": "안기배",
+        "nameEn": "KIBE AN",
+        "initials": "KB",
+        "role": "UI/UX를 이해하는 풀스택 개발자",
+        "roleSub": "Design-minded Full-stack Developer · React / NestJS",
+        "email": "gibs5206@gmail.com",
+        "phone": "010-4966-5507",
+        "heroCopy": "디자이너의 눈으로 화면을 보고,\n개발자의 손으로 끝까지 만듭니다",
+        "heroLead": "산업디자인을 전공하고 그래픽·웹디자인 자격을 취득한 뒤 개발자로 전환했습니다. 채용솔루션을 약 2.5년간 운영하며 현업 사용자의 업무 흐름을 익혔고, 퍼블리싱된 화면을 React 컴포넌트로 옮기는 일부터 NestJS·PostgreSQL 백엔드와 배포까지 혼자 완성해 봤습니다.",
+        "keywords": [
+            "디자인 전공 · UI/UX 이해",
+            "React · TypeScript",
+            "NestJS · SQL",
+            "디자이너 · 기획자 협업"
+        ],
+        "summary": "디자인 전공을 바탕으로 개발 직무로 전환한 풀스택 개발자입니다. 화면을 사용자 입장에서 먼저 보고, 디자이너·기획자와 같은 언어로 요구사항을 맞춘 뒤, 프론트엔드부터 데이터베이스·배포까지 구현합니다."
+    },
+    "resume": {
+        "roleLine": "프론트엔드 중심 풀스택 개발자 · React · TypeScript",
+        "github": "https://kb-ahn.github.io",
+        "photo": "assets-src/profile-pic.png",
+        "portfolioPdf": "/public/kban_portfolio.pdf",
+        "siteUrl": "https://kb-ahn.github.io",
+        "ogImage": "https://kb-ahn.github.io/public/img/hero.png",
+        "employer": "㈜커리어넷",
+        "experienceStart": "2023-09-11",
+        "developmentStart": "2024-07-01",
+        "educationSummary": "산업디자인공학 전공 · 디자인 자격 4종",
+        "careerDetail": "2023.09–2024.02 콘텐츠 마케팅(마크업·SEO) · 2024.07–현재 웹 개발",
+        "skillGroups": [
+            {
+                "group": "Frontend",
+                "items": "React, TypeScript, JavaScript, HTML/CSS, Tailwind CSS, jQuery"
+            },
+            {
+                "group": "Backend",
+                "items": "NestJS, Node.js, PostgreSQL, MSSQL, Classic ASP"
+            },
+            {
+                "group": "Infra·Tools",
+                "items": "Nginx, IIS (URL Rewrite), Object Storage, Git, Codex(AI 코딩 도구)"
+            },
+            {
+                "group": "Design",
+                "items": "산업디자인, Photoshop, Illustrator, Figma (디자이너·기획자와 협업)"
+            }
+        ],
+        "projectPoints": {
+            "interview": [
+                "기존 채용솔루션 안의 면접 기능을 분석해, 독립적으로 운영할 수 있는 신규 면접 서비스로 다시 설계",
+                "유지보수 과정에서 파악한 업무 흐름을 바탕으로 신규 면접 서비스의 사용자 흐름과 화면 구성을 설계",
+                "PostgreSQL 데이터베이스 설계, NestJS 백엔드와 React·TypeScript 프론트엔드 개발, Nginx 배포 환경 구축",
+                "AI 코딩 도구(Codex)를 코드 작성 보조와 오류 분석에 활용하고, 설계와 핵심 로직은 직접 수행"
+            ],
+            "saas": [
+                "기관별로 따로 운영하던 채용솔루션을 여러 고객사가 함께 쓰는 SaaS형 서비스로 전환",
+                "IIS URL Rewrite로 URL 경로에 따라 고객사별 요청을 나누는 구조 구현",
+                "MSSQL에서 고객사 식별값으로 데이터를 구분하는 멀티테넌트 구조 적용",
+                "Object Storage를 연동해 이력서·첨부파일 저장 환경 구성",
+                "기관별 로고·회사소개·홈 배너를 편집하는 사이트 설정 백엔드 기능을 구현해 기관별 맞춤 구성을 지원 (화면 퍼블리싱은 퍼블리셔 담당)"
+            ],
+            "conversion": [
+                "Classic ASP와 .NET 관리자 시스템의 소스를 분석해 업무 흐름과 데이터 처리 구조를 파악하고 React·NestJS 기반으로 전환",
+                "NestJS 백엔드 API를 개발하고 MSSQL과 연동했으며, 공통 로직을 common 모듈로 분리해 재사용",
+                "약 25개 관리자 페이지의 기능을 구현하고, 공통 React 컴포넌트를 분리해 각 페이지에서 재사용하며 API 연결",
+                "오픈소스 에디터를 관리자 페이지에 연동해 공지사항 등의 마크업·HTML을 직접 수정할 수 있도록 구현"
+            ],
+            "aitest": [
+                "외부 AI 직무역량검사 솔루션을 API로 연동해 웹사이트에서 평가 기능을 이용할 수 있도록 구현",
+                "커뮤니티와 직무역량검사 소개 페이지의 초기 마크업을 직접 구현",
+                "12개 지사별 접근 권한을 분리해 회원을 관리하고, 지사별 운영을 지원"
+            ],
+            "operations": [
+                "현재 27개 기관의 입찰형 채용대행 사이트를 운영·커스터마이징하고 오류 대응과 유지보수를 수행 (동시 운영 최대 5~7개 기관)",
+                "SQL 쿼리와 데이터 처리 로직 개선, 사용자 인증·세션·스케줄러 유지보수, 오류 분석과 수정"
+            ]
+        }
+    },
+    "stats": [
+        {
+            "value": "3년 개월",
+            "label": "실무 경력",
+            "note": "커리어넷 연구소 선임연구원 (재직 중)"
+        },
+        {
+            "value": "4종",
+            "label": "그래픽 · 웹디자인 자격",
+            "note": "웹디자인개발기능사 · 컴퓨터그래픽기능사 · GTQ · GTQi"
+        },
+        {
+            "value": "1인",
+            "label": "화면부터 배포까지 단독 개발",
+            "note": "면접시스템 · 약 3개월"
+        },
+        {
+            "value": "3 / 4",
+            "label": "디자인·기획 직군 협업 프로젝트",
+            "note": "주요 프로젝트 4건 중 3건"
+        }
     ],
-    "summary": "디자인 전공을 바탕으로 개발 직무로 전환한 풀스택 개발자입니다. 화면을 사용자 입장에서 먼저 보고, 디자이너·기획자와 같은 언어로 요구사항을 맞춘 뒤, 프론트엔드부터 데이터베이스·배포까지 구현합니다."
-  },
-  "resume": {
-    "roleLine": "프론트엔드 중심 풀스택 개발자 · React · TypeScript",
-    "github": "https://kb-ahn.github.io",
-    "photo": "assets-src/profile-pic.png",
-    "portfolioPdf": "/public/kban_portfolio.pdf",
-    "siteUrl": "https://kb-ahn.github.io",
-    "ogImage": "https://kb-ahn.github.io/public/img/hero.png",
-    "employer": "㈜커리어넷",
-    "experienceStart": "2023-09-11",
-    "developmentStart": "2024-07-01",
-    "educationSummary": "산업디자인공학 전공 · 디자인 자격 4종",
-    "careerDetail": "2023.09–2024.02 콘텐츠 마케팅(마크업·SEO) · 2024.07–현재 웹 개발",
-    "skillGroups": [
-      { "group": "Frontend", "items": "React, TypeScript, JavaScript, HTML/CSS, Tailwind CSS, jQuery" },
-      { "group": "Backend", "items": "NestJS, Node.js, PostgreSQL, MSSQL, Classic ASP" },
-      { "group": "Infra·Tools", "items": "Nginx, IIS (URL Rewrite), Object Storage, Git, Codex(AI 코딩 도구)" },
-      { "group": "Design", "items": "산업디자인, Photoshop, Illustrator, Figma (디자이너·기획자와 협업)" }
+    "whyMe": [
+        {
+            "no": "01",
+            "title": "디자인 전공, 화면을 사용자의 눈으로 봅니다",
+            "body": "산업디자인을 전공하고 웹디자인개발기능사·컴퓨터그래픽기능사·GTQ·GTQi 1급을 취득했습니다. 퍼블리싱된 화면을 React 컴포넌트로 옮길 때도 레이아웃과 사용 흐름이 의도대로 동작하는지부터 확인합니다.",
+            "tag": "UI/UX 이해 · 컴포넌트화"
+        },
+        {
+            "no": "02",
+            "title": "디자이너 · 기획자와 같은 언어로 일합니다",
+            "body": "주요 프로젝트 4건 중 3건을 기획·디자인·퍼블리싱 담당자와 함께 진행했습니다. 3년간 고객사·운영 담당자의 요구사항을 기능으로 옮기며, 현업 사용자의 업무 흐름을 이해하는 감각을 쌓았습니다.",
+            "tag": "협업 · 요구사항 구현"
+        },
+        {
+            "no": "03",
+            "title": "화면부터 데이터, 배포까지 혼자 완성합니다",
+            "body": "면접시스템을 독립 서비스로 분리하며 업무 분석 → PostgreSQL 설계 → NestJS·React 개발 → Nginx 배포까지 약 3개월간 단독으로 수행했습니다. 레거시 Classic ASP·.NET 시스템을 분석해 새 스택으로 옮긴 경험도 있습니다.",
+            "tag": "End-to-End · 레거시 전환"
+        }
     ],
-    "projectPoints": {
-      "interview": [
-        "기존 채용솔루션 안의 면접 기능을 분석해, 독립적으로 운영할 수 있는 신규 면접 서비스로 다시 설계",
-        "유지보수 과정에서 파악한 업무 흐름을 바탕으로 신규 면접 서비스의 사용자 흐름과 화면 구성을 설계",
-        "PostgreSQL 데이터베이스 설계, NestJS 백엔드와 React·TypeScript 프론트엔드 개발, Nginx 배포 환경 구축",
-        "AI 코딩 도구(Codex)를 코드 작성 보조와 오류 분석에 활용하고, 설계와 핵심 로직은 직접 수행"
-      ],
-      "saas": [
-        "기관별로 따로 운영하던 채용솔루션을 여러 고객사가 함께 쓰는 SaaS형 서비스로 전환",
-        "IIS URL Rewrite로 URL 경로에 따라 고객사별 요청을 나누는 구조 구현",
-        "MSSQL에서 고객사 식별값으로 데이터를 구분하는 멀티테넌트 구조 적용",
-        "Object Storage를 연동해 이력서·첨부파일 저장 환경 구성",
-        "기관별 로고·회사소개·홈 배너를 편집하는 사이트 설정 백엔드 기능을 구현해 기관별 맞춤 구성을 지원 (화면 퍼블리싱은 퍼블리셔 담당)"
-      ],
-      "conversion": [
-        "Classic ASP와 .NET 관리자 시스템의 소스를 분석해 업무 흐름과 데이터 처리 구조를 파악하고 React·NestJS 기반으로 전환",
-        "NestJS 백엔드 API를 개발하고 MSSQL과 연동했으며, 공통 로직을 common 모듈로 분리해 재사용",
-        "약 25개 관리자 페이지의 기능을 구현하고, 공통 React 컴포넌트를 분리해 각 페이지에서 재사용하며 API 연결",
-        "오픈소스 에디터를 관리자 페이지에 연동해 공지사항 등의 마크업·HTML을 직접 수정할 수 있도록 구현"
-      ],
-      "aitest": [
-        "외부 AI 직무역량검사 솔루션을 API로 연동해 웹사이트에서 평가 기능을 이용할 수 있도록 구현",
-        "커뮤니티와 직무역량검사 소개 페이지의 초기 마크업을 직접 구현",
-        "12개 지사별 접근 권한을 분리해 회원을 관리하고, 지사별 운영을 지원"
-      ],
-      "operations": [
-        "현재 27개 기관의 입찰형 채용대행 사이트를 운영·커스터마이징하고 오류 대응과 유지보수를 수행 (동시 운영 최대 5~7개 기관)",
-        "SQL 쿼리와 데이터 처리 로직 개선, 사용자 인증·세션·스케줄러 유지보수, 오류 분석과 수정"
-      ]
-    }
-  },
-  "stats": [
-    {
-      "value": "3년 개월",
-      "label": "실무 경력",
-      "note": "커리어넷 연구소 선임연구원 (재직 중)"
-    },
-    {
-      "value": "4종",
-      "label": "그래픽 · 웹디자인 자격",
-      "note": "웹디자인개발기능사 · 컴퓨터그래픽기능사 · GTQ · GTQi"
-    },
-    {
-      "value": "1인",
-      "label": "화면부터 배포까지 단독 개발",
-      "note": "면접시스템 · 약 3개월"
-    },
-    {
-      "value": "3 / 4",
-      "label": "디자인·기획 직군 협업 프로젝트",
-      "note": "주요 프로젝트 4건 중 3건"
-    }
-  ],
-  "whyMe": [
-    {
-      "no": "01",
-      "title": "디자인 전공, 화면을 사용자의 눈으로 봅니다",
-      "body": "산업디자인을 전공하고 웹디자인개발기능사·컴퓨터그래픽기능사·GTQ·GTQi 1급을 취득했습니다. 퍼블리싱된 화면을 React 컴포넌트로 옮길 때도 레이아웃과 사용 흐름이 의도대로 동작하는지부터 확인합니다.",
-      "tag": "UI/UX 이해 · 컴포넌트화"
-    },
-    {
-      "no": "02",
-      "title": "디자이너 · 기획자와 같은 언어로 일합니다",
-      "body": "주요 프로젝트 4건 중 3건을 기획·디자인·퍼블리싱 담당자와 함께 진행했습니다. 3년간 고객사·운영 담당자의 요구사항을 기능으로 옮기며, 현업 사용자의 업무 흐름을 이해하는 감각을 쌓았습니다.",
-      "tag": "협업 · 요구사항 구현"
-    },
-    {
-      "no": "03",
-      "title": "화면부터 데이터, 배포까지 혼자 완성합니다",
-      "body": "면접시스템을 독립 서비스로 분리하며 업무 분석 → PostgreSQL 설계 → NestJS·React 개발 → Nginx 배포까지 약 3개월간 단독으로 수행했습니다. 레거시 Classic ASP·.NET 시스템을 분석해 새 스택으로 옮긴 경험도 있습니다.",
-      "tag": "End-to-End · 레거시 전환"
-    }
-  ],
-  "projects": [
-    {
-      "id": "interview",
-      "images": ["/img/cover-interview-1.png","/img/cover-interview-2.png","/img/cover-interview-3.png","/img/cover-interview-4.png","/img/cover-interview-5.png"],
-      "title": "면접시스템 신규 개발",
-      "subtitle": "채용솔루션에 종속된 면접 기능을 독립형 서비스로",
-      "period": "2026.05 ~ 2026.08 (약 3개월)",
-      "team": "단독 개발",
-      "role": "기존 시스템 분석, 시스템 구조 · DB 설계, 백엔드 · 프론트엔드 개발, 배포 환경 구축",
-      "stack": [
-        "NestJS",
-        "React",
-        "TypeScript",
-        "PostgreSQL",
-        "Nginx",
-        "Git",
-        "Codex"
-      ],
-      "highlight": "분석부터 배포까지 1인 수행",
-      "problem": "면접 기능이 기존 채용솔루션 안에 구축되어 있어, 면접만 필요한 고객도 채용솔루션 전체에 묶여야 했습니다.",
-      "points": [
-        "기존 채용솔루션 면접시스템의 업무 프로세스와 주요 기능을 분석",
-        "기존 업무 흐름을 바탕으로 독립 운영이 가능한 신규 면접시스템 설계",
-        "신규 서비스의 시스템 구조와 PostgreSQL 데이터베이스 설계",
-        "NestJS 백엔드 + React · TypeScript 프론트엔드 개발",
-        "Nginx 기반 웹 서비스 환경 구성 및 배포 환경 구축",
-        "AI 코딩 도구(Codex)를 활용하여 코드 작성 보조 · 오류 분석 · 개선 → 1인 개발 생산성 확보"
-      ],
-      "diagram": {
-        "caption": "시스템 구성",
-        "cols": [
-          [
-            {
-              "t": "사용자",
-              "s": "면접관 · 지원자 · 관리자"
-            }
-          ],
-          [
-            {
-              "t": "Nginx",
-              "s": "웹 서비스 · 배포 환경",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "React · TypeScript",
-              "s": "프론트엔드",
-              "hl": true
+    "projects": [
+        {
+            "id": "interview",
+            "images": [
+                "/img/cover-interview-1.png",
+                "/img/cover-interview-2.png",
+                "/img/cover-interview-3.png",
+                "/img/cover-interview-4.png",
+                "/img/cover-interview-5.png"
+            ],
+            "title": "면접시스템 신규 개발",
+            "subtitle": "채용솔루션에 종속된 면접 기능을 독립형 서비스로",
+            "period": "2026.05 ~ 2026.08 (약 3개월)",
+            "team": "단독 개발",
+            "role": "기존 시스템 분석, 시스템 구조 · DB 설계, 백엔드 · 프론트엔드 개발, 배포 환경 구축",
+            "stack": [
+                "NestJS",
+                "React",
+                "TypeScript",
+                "PostgreSQL",
+                "Nginx",
+                "Git",
+                "Codex"
+            ],
+            "highlight": "분석부터 배포까지 1인 수행",
+            "problem": "면접 기능이 기존 채용솔루션 안에 구축되어 있어, 면접만 필요한 고객도 채용솔루션 전체에 묶여야 했습니다.",
+            "points": [
+                "기존 채용솔루션 면접시스템의 업무 프로세스와 주요 기능을 분석",
+                "기존 업무 흐름을 바탕으로 독립 운영이 가능한 신규 면접시스템 설계",
+                "신규 서비스의 시스템 구조와 PostgreSQL 데이터베이스 설계",
+                "NestJS 백엔드 + React · TypeScript 프론트엔드 개발",
+                "Nginx 기반 웹 서비스 환경 구성 및 배포 환경 구축",
+                "AI 코딩 도구(Codex)를 활용하여 코드 작성 보조 · 오류 분석 · 개선 → 1인 개발 생산성 확보"
+            ],
+            "diagram": {
+                "caption": "시스템 구성",
+                "cols": [
+                    [
+                        {
+                            "t": "사용자",
+                            "s": "면접관 · 지원자 · 관리자"
+                        }
+                    ],
+                    [
+                        {
+                            "t": "Nginx",
+                            "s": "웹 서비스 · 배포 환경",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "React · TypeScript",
+                            "s": "프론트엔드",
+                            "hl": true
+                        },
+                        {
+                            "t": "NestJS",
+                            "s": "백엔드 API",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "PostgreSQL",
+                            "s": "신규 DB 설계",
+                            "hl": true
+                        }
+                    ]
+                ]
             },
-            {
-              "t": "NestJS",
-              "s": "백엔드 API",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "PostgreSQL",
-              "s": "신규 DB 설계",
-              "hl": true
-            }
-          ]
-        ]
-      },
-      "steps": [
-        "업무 분석",
-        "구조 · DB 설계",
-        "백엔드 개발",
-        "프론트엔드 개발",
-        "배포 환경 구축"
-      ]
-    },
-    {
-      "id": "saas",
-      "images": ["/img/cover-saas-1.png", "/img/cover-saas-2.png", "/img/cover-saas-3.png", "/img/cover-saas-4.png", "/img/cover-saas-5.png"],
-      "title": "SaaS형 채용솔루션 개발",
-      "subtitle": "기관별 설치형 솔루션을 여러 고객사가 함께 쓰는 SaaS로",
-      "period": "2025.11 ~ 2026.05 (약 7개월)",
-      "team": "개발 2 · 기획/디자인 1 · 퍼블리싱 1",
-      "role": "기존 채용솔루션 분석 및 SaaS 서비스 구조 구현",
-      "stack": [
-        "Classic ASP",
-        "IIS",
-        "IIS URL Rewrite",
-        "MSSQL",
-        "Object Storage"
-      ],
-      "highlight": "멀티테넌트 구조 설계 · 구현",
-      "problem": "기관마다 따로 운영하던 채용솔루션을, 하나의 서비스에서 여러 고객사가 이용할 수 있는 구조로 바꿔야 했습니다.",
-      "points": [
-        "기존 채용솔루션의 업무 프로세스와 기능을 분석해 SaaS 구조에 맞게 재적용 · 개선",
-        "IIS URL Rewrite로 URL 경로 기반 고객사별 요청 분기 구조 구현",
-        "MSSQL에서 고객사 식별값 기준으로 데이터를 구분하는 멀티테넌트 데이터 구조 적용",
-        "Object Storage 연동으로 이력서 · 첨부파일 저장 · 관리 환경 구성",
-        "Classic ASP 기반 웹 기능 개발 및 MSSQL 연동"
-      ],
-      "diagram": {
-        "caption": "요청 분기 · 데이터 분리 구조",
-        "cols": [
-          [
-            {
-              "t": "고객사 A",
-              "s": "/기관A/..."
+            "steps": [
+                "업무 분석",
+                "구조 · DB 설계",
+                "백엔드 개발",
+                "프론트엔드 개발",
+                "배포 환경 구축"
+            ]
+        },
+        {
+            "id": "saas",
+            "images": [
+                "/img/cover-saas-1.png",
+                "/img/cover-saas-2.png",
+                "/img/cover-saas-3.png",
+                "/img/cover-saas-4.png",
+                "/img/cover-saas-5.png"
+            ],
+            "title": "SaaS형 채용솔루션 개발",
+            "subtitle": "기관별 설치형 솔루션을 여러 고객사가 함께 쓰는 SaaS로",
+            "period": "2025.11 ~ 2026.05 (약 7개월)",
+            "team": "개발 2 · 기획/디자인 1 · 퍼블리싱 1",
+            "role": "기존 채용솔루션 분석 및 SaaS 서비스 구조 구현",
+            "stack": [
+                "Classic ASP",
+                "IIS",
+                "IIS URL Rewrite",
+                "MSSQL",
+                "Object Storage"
+            ],
+            "highlight": "멀티테넌트 구조 설계 · 구현",
+            "problem": "기관마다 따로 운영하던 채용솔루션을, 하나의 서비스에서 여러 고객사가 이용할 수 있는 구조로 바꿔야 했습니다.",
+            "points": [
+                "기존 채용솔루션의 업무 프로세스와 기능을 분석해 SaaS 구조에 맞게 재적용 · 개선",
+                "IIS URL Rewrite로 URL 경로 기반 고객사별 요청 분기 구조 구현",
+                "MSSQL에서 고객사 식별값 기준으로 데이터를 구분하는 멀티테넌트 데이터 구조 적용",
+                "Object Storage 연동으로 이력서 · 첨부파일 저장 · 관리 환경 구성",
+                "Classic ASP 기반 웹 기능 개발 및 MSSQL 연동"
+            ],
+            "diagram": {
+                "caption": "요청 분기 · 데이터 분리 구조",
+                "cols": [
+                    [
+                        {
+                            "t": "고객사 A",
+                            "s": "/기관A/..."
+                        },
+                        {
+                            "t": "고객사 B",
+                            "s": "/기관B/..."
+                        }
+                    ],
+                    [
+                        {
+                            "t": "IIS URL Rewrite",
+                            "s": "경로 기반 고객사 분기",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "Classic ASP",
+                            "s": "공통 채용 애플리케이션",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "MSSQL",
+                            "s": "고객사 식별값으로 데이터 구분",
+                            "hl": true
+                        },
+                        {
+                            "t": "Object Storage",
+                            "s": "이력서 · 첨부파일",
+                            "hl": true
+                        }
+                    ]
+                ]
             },
-            {
-              "t": "고객사 B",
-              "s": "/기관B/..."
-            }
-          ],
-          [
-            {
-              "t": "IIS URL Rewrite",
-              "s": "경로 기반 고객사 분기",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "Classic ASP",
-              "s": "공통 채용 애플리케이션",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "MSSQL",
-              "s": "고객사 식별값으로 데이터 구분",
-              "hl": true
+            "steps": [
+                "기존 기능 분석",
+                "URL 분기 설계",
+                "멀티테넌트 DB",
+                "파일 스토리지 연동",
+                "기능 이식 · 개선"
+            ]
+        },
+        {
+            "id": "conversion",
+            "images": [
+                "/img/cover-conversion-1.png",
+                "/img/cover-conversion-2.png",
+                "/img/cover-conversion-3.png",
+                "/img/cover-conversion-4.png",
+                "/img/cover-conversion-5.png"
+            ],
+            "title": "인재채움뱅크 관리자 시스템 언어 컨버전",
+            "subtitle": "Classic ASP · .NET 관리자 → NestJS · React",
+            "period": "2025.07 ~ 2025.11 (약 4개월)",
+            "team": "개발 2 · 기획 1 · 퍼블리싱 1",
+            "role": "레거시 소스 분석, NestJS API 개발, React 프론트엔드 구현",
+            "stack": [
+                "NestJS",
+                "React",
+                "TypeScript",
+                "MSSQL"
+            ],
+            "highlight": "퍼블리싱 화면 → React 컴포넌트 · 레거시 전환",
+            "problem": "오래된 Classic ASP · .NET 관리자 시스템의 업무 로직을 빠짐없이 새 기술 스택으로 옮겨야 했습니다.",
+            "points": [
+                "기존 Classic ASP · .NET 관리자 시스템 소스 분석으로 업무 프로세스 · 주요 기능 파악",
+                "기존 업무 로직과 데이터 처리 구조를 분석해 신규 시스템에 적용",
+                "NestJS 기반 백엔드 API 개발 및 MSSQL 연동",
+                "퍼블리싱된 화면을 React 컴포넌트로 연동하고 API와 연결해 관리자 기능 재구현",
+                "React · TypeScript로 관리자 페이지 기능 및 기존 업무 로직 구현"
+            ],
+            "diagram": {
+                "caption": "전환 흐름 (Before → After)",
+                "cols": [
+                    [
+                        {
+                            "t": "Classic ASP · .NET",
+                            "s": "기존 관리자 시스템"
+                        }
+                    ],
+                    [
+                        {
+                            "t": "소스 분석",
+                            "s": "업무 로직 · 데이터 구조",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "React · TypeScript",
+                            "s": "퍼블리싱 화면 → 컴포넌트",
+                            "hl": true
+                        },
+                        {
+                            "t": "NestJS",
+                            "s": "백엔드 API",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "MSSQL",
+                            "s": "기존 데이터베이스 연동",
+                            "hl": true
+                        }
+                    ]
+                ]
             },
-            {
-              "t": "Object Storage",
-              "s": "이력서 · 첨부파일",
-              "hl": true
-            }
-          ]
-        ]
-      },
-      "steps": [
-        "기존 기능 분석",
-        "URL 분기 설계",
-        "멀티테넌트 DB",
-        "파일 스토리지 연동",
-        "기능 이식 · 개선"
-      ]
-    },
-    {
-      "id": "conversion",
-      "images": ["/img/cover-conversion-1.png","/img/cover-conversion-2.png","/img/cover-conversion-3.png","/img/cover-conversion-4.png","/img/cover-conversion-5.png"],
-      "title": "인재채움뱅크 관리자 시스템 언어 컨버전",
-      "subtitle": "Classic ASP · .NET 관리자 → NestJS · React",
-      "period": "2025.07 ~ 2025.11 (약 4개월)",
-      "team": "개발 2 · 기획 1 · 퍼블리싱 1",
-      "role": "레거시 소스 분석, NestJS API 개발, React 프론트엔드 구현",
-      "stack": [
-        "NestJS",
-        "React",
-        "TypeScript",
-        "MSSQL"
-      ],
-      "highlight": "퍼블리싱 화면 → React 컴포넌트 · 레거시 전환",
-      "problem": "오래된 Classic ASP · .NET 관리자 시스템의 업무 로직을 빠짐없이 새 기술 스택으로 옮겨야 했습니다.",
-      "points": [
-        "기존 Classic ASP · .NET 관리자 시스템 소스 분석으로 업무 프로세스 · 주요 기능 파악",
-        "기존 업무 로직과 데이터 처리 구조를 분석해 신규 시스템에 적용",
-        "NestJS 기반 백엔드 API 개발 및 MSSQL 연동",
-        "퍼블리싱된 화면을 React 컴포넌트로 연동하고 API와 연결해 관리자 기능 재구현",
-        "React · TypeScript로 관리자 페이지 기능 및 기존 업무 로직 구현"
-      ],
-      "diagram": {
-        "caption": "전환 흐름 (Before → After)",
-        "cols": [
-          [
-            {
-              "t": "Classic ASP · .NET",
-              "s": "기존 관리자 시스템"
-            }
-          ],
-          [
-            {
-              "t": "소스 분석",
-              "s": "업무 로직 · 데이터 구조",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "React · TypeScript",
-              "s": "퍼블리싱 화면 → 컴포넌트",
-              "hl": true
+            "steps": [
+                "레거시 소스 분석",
+                "업무 로직 정리",
+                "NestJS API",
+                "React 화면 연동",
+                "기능 재현 검증"
+            ]
+        },
+        {
+            "id": "aitest",
+            "images": [
+                "/img/cover-aitest-1.png",
+                "/img/cover-aitest-2.png"
+            ],
+            "title": "AI 직무역량검사 평가 페이지 · 커뮤니티 사이트",
+            "subtitle": "단일 페이지 서비스를 독립 웹사이트로 확장",
+            "period": "2024.12 ~ 2025.03 (약 4개월)",
+            "team": "개발 2 · 기획 1 · 디자인 1",
+            "role": "웹 개발, 사이트 유지보수 · 운영",
+            "stack": [
+                "Classic ASP",
+                "IIS",
+                "MSSQL"
+            ],
+            "highlight": "서비스 확장 · 운영",
+            "problem": "단일 페이지로 운영되던 AI 직무역량검사를, 대학사업 지사들이 함께 쓰는 웹사이트로 넓혀야 했습니다.",
+            "points": [
+                "단일 페이지 형태의 AI 직무역량검사 서비스를 별도 웹사이트로 확장 구축",
+                "직무역량검사 평가 기능과 커뮤니티 기능을 통합해 이용 환경 개선",
+                "각 대학사업 지사에서 활용할 수 있도록 사이트 기능 개발 · 운영 지원",
+                "Classic ASP 웹 기능 개발 및 MSSQL 연동, 운영 중 오류 수정 · 기능 개선"
+            ],
+            "diagram": {
+                "caption": "서비스 확장",
+                "cols": [
+                    [
+                        {
+                            "t": "기존",
+                            "s": "단일 페이지 서비스"
+                        }
+                    ],
+                    [
+                        {
+                            "t": "독립 웹사이트",
+                            "s": "Classic ASP · MSSQL",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "직무역량검사 평가",
+                            "s": "평가 기능"
+                        },
+                        {
+                            "t": "커뮤니티",
+                            "s": "이용자 소통",
+                            "hl": true
+                        }
+                    ],
+                    [
+                        {
+                            "t": "대학사업 지사",
+                            "s": "지사별 활용 · 운영 지원"
+                        }
+                    ]
+                ]
             },
-            {
-              "t": "NestJS",
-              "s": "백엔드 API",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "MSSQL",
-              "s": "기존 데이터베이스 연동",
-              "hl": true
-            }
-          ]
-        ]
-      },
-      "steps": [
-        "레거시 소스 분석",
-        "업무 로직 정리",
-        "NestJS API",
-        "React 화면 연동",
-        "기능 재현 검증"
-      ]
-    },
-    {
-      "id": "aitest",
-      "images": ["/img/cover-aitest-1.png", "/img/cover-aitest-2.png"],
-      "title": "AI 직무역량검사 평가 페이지 · 커뮤니티 사이트",
-      "subtitle": "단일 페이지 서비스를 독립 웹사이트로 확장",
-      "period": "2024.12 ~ 2025.03 (약 4개월)",
-      "team": "개발 2 · 기획 1 · 디자인 1",
-      "role": "웹 개발, 사이트 유지보수 · 운영",
-      "stack": [
-        "Classic ASP",
-        "IIS",
-        "MSSQL"
-      ],
-      "highlight": "서비스 확장 · 운영",
-      "problem": "단일 페이지로 운영되던 AI 직무역량검사를, 대학사업 지사들이 함께 쓰는 웹사이트로 넓혀야 했습니다.",
-      "points": [
-        "단일 페이지 형태의 AI 직무역량검사 서비스를 별도 웹사이트로 확장 구축",
-        "직무역량검사 평가 기능과 커뮤니티 기능을 통합해 이용 환경 개선",
-        "각 대학사업 지사에서 활용할 수 있도록 사이트 기능 개발 · 운영 지원",
-        "Classic ASP 웹 기능 개발 및 MSSQL 연동, 운영 중 오류 수정 · 기능 개선"
-      ],
-      "diagram": {
-        "caption": "서비스 확장",
-        "cols": [
-          [
-            {
-              "t": "기존",
-              "s": "단일 페이지 서비스"
-            }
-          ],
-          [
-            {
-              "t": "독립 웹사이트",
-              "s": "Classic ASP · MSSQL",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "직무역량검사 평가",
-              "s": "평가 기능"
-            },
-            {
-              "t": "커뮤니티",
-              "s": "이용자 소통",
-              "hl": true
-            }
-          ],
-          [
-            {
-              "t": "대학사업 지사",
-              "s": "지사별 활용 · 운영 지원"
-            }
-          ]
-        ]
-      },
-      "steps": [
-        "요구사항 정리",
-        "사이트 확장 구축",
-        "평가 · 커뮤니티 통합",
-        "지사 운영 지원"
-      ]
-    }
-  ],
-  "operations": {
-    "title": "기관별 채용솔루션 운영 · 유지보수",
-    "period": "2023.09 ~ 현재 · 상시 담당",
-    "stack": [
-      "Classic ASP",
-      "IIS",
-      "MSSQL",
-      "JavaScript",
-      "jQuery"
+            "steps": [
+                "요구사항 정리",
+                "사이트 확장 구축",
+                "평가 · 커뮤니티 통합",
+                "지사 운영 지원"
+            ]
+        }
     ],
-    "points": [
-      "기관별 채용솔루션 웹사이트 유지보수 · 운영 관리 및 기관별 커스터마이징",
-      "고객사 · 운영 담당자 요구사항을 반영한 신규 기능 개발과 기존 기능 개선",
-      "SQL 쿼리 작성 및 데이터 처리 로직 개선으로 업무 효율 향상",
-      "사용자 인증 · 세션 관리, 스케줄러 등 운영 필수 기능 개발 · 유지보수",
-      "운영 중 발생하는 오류 분석 · 수정 및 데이터 문제 해결, 기관별 환경에 맞춘 안정성 개선"
-    ]
-  },
-  "skills": [
-    {
-      "group": "UI · Design",
-      "items": [
-        "산업디자인 전공",
-        "웹디자인개발기능사",
-        "컴퓨터그래픽기능사 · GTQ · GTQi 1급",
-        "퍼블리싱 화면 React 컴포넌트화",
-        "디자이너 · 기획자 협업",
-        "영상 기획 · 편집"
-      ]
+    "operations": {
+        "title": "기관별 채용솔루션 운영 · 유지보수",
+        "period": "2023.09 ~ 현재 · 상시 담당",
+        "stack": [
+            "Classic ASP",
+            "IIS",
+            "MSSQL",
+            "JavaScript",
+            "jQuery"
+        ],
+        "points": [
+            "기관별 채용솔루션 웹사이트 유지보수 · 운영 관리 및 기관별 커스터마이징",
+            "고객사 · 운영 담당자 요구사항을 반영한 신규 기능 개발과 기존 기능 개선",
+            "SQL 쿼리 작성 및 데이터 처리 로직 개선으로 업무 효율 향상",
+            "사용자 인증 · 세션 관리, 스케줄러 등 운영 필수 기능 개발 · 유지보수",
+            "운영 중 발생하는 오류 분석 · 수정 및 데이터 문제 해결, 기관별 환경에 맞춘 안정성 개선"
+        ]
     },
-    {
-      "group": "Frontend",
-      "items": [
-        "React",
-        "TypeScript",
-        "JavaScript",
-        "jQuery"
-      ]
+    "skills": [
+        {
+            "group": "UI · Design",
+            "items": [
+                "산업디자인 전공",
+                "웹디자인개발기능사",
+                "컴퓨터그래픽기능사 · GTQ · GTQi 1급",
+                "퍼블리싱 화면 React 컴포넌트화",
+                "디자이너 · 기획자 협업",
+                "영상 기획 · 편집"
+            ]
+        },
+        {
+            "group": "Frontend",
+            "items": [
+                "React",
+                "TypeScript",
+                "JavaScript",
+                "jQuery"
+            ]
+        },
+        {
+            "group": "Backend",
+            "items": [
+                "NestJS",
+                "Node.js",
+                "Classic ASP",
+                "REST API",
+                "인증 · 세션 관리",
+                "스케줄러"
+            ]
+        },
+        {
+            "group": "Database",
+            "items": [
+                "MSSQL",
+                "PostgreSQL",
+                "SQL 쿼리 작성 · 개선",
+                "멀티테넌트 데이터 설계"
+            ]
+        },
+        {
+            "group": "Infra · Tools",
+            "items": [
+                "Nginx",
+                "IIS",
+                "IIS URL Rewrite",
+                "Object Storage",
+                "Git",
+                "Codex (AI 개발 도구)"
+            ]
+        }
+    ],
+    "story": {
+        "title": "디자인에서 개발로",
+        "steps": [
+            {
+                "k": "산업디자인 전공",
+                "d": "한국산업기술대학교 산업디자인공학과 졸업 (졸업작품: 골프 1인 모빌리티 기획 · 디자인)"
+            },
+            {
+                "k": "영상 · 콘텐츠",
+                "d": "영상 제작 인턴(영상 기획 · 촬영 · 편집)과 콘텐츠 마케팅 인턴으로 디지털 콘텐츠 제작 · 온라인 서비스 운영을 경험"
+            },
+            {
+                "k": "마크업 · SEO",
+                "d": "현 직장에서 콘텐츠 마케팅을 하며 웹페이지 마크업 · SEO 작업을 맡아 웹 서비스가 동작하는 구조에 흥미"
+            },
+            {
+                "k": "개발 직무 전환",
+                "d": "Classic ASP · MSSQL 유지보수부터 시작해 채용 · 면접 시스템 전반을 담당"
+            },
+            {
+                "k": "풀스택 확장",
+                "d": "NestJS · React · TypeScript · PostgreSQL로 레거시 전환과 신규 서비스 단독 구축"
+            }
+        ]
     },
-    {
-      "group": "Backend",
-      "items": [
-        "NestJS",
-        "Node.js",
-        "Classic ASP",
-        "REST API",
-        "인증 · 세션 관리",
-        "스케줄러"
-      ]
-    },
-    {
-      "group": "Database",
-      "items": [
-        "MSSQL",
-        "PostgreSQL",
-        "SQL 쿼리 작성 · 개선",
-        "멀티테넌트 데이터 설계"
-      ]
-    },
-    {
-      "group": "Infra · Tools",
-      "items": [
-        "Nginx",
-        "IIS",
-        "IIS URL Rewrite",
-        "Object Storage",
-        "Git",
-        "Codex (AI 개발 도구)"
-      ]
-    }
-  ],
-  "story": {
-    "title": "디자인에서 개발로",
-    "steps": [
-      {
-        "k": "산업디자인 전공",
-        "d": "한국산업기술대학교 산업디자인공학과 졸업 (졸업작품: 골프 1인 모빌리티 기획 · 디자인)"
-      },
-      {
-        "k": "영상 · 콘텐츠",
-        "d": "영상 제작 인턴(영상 기획 · 촬영 · 편집)과 콘텐츠 마케팅 인턴으로 디지털 콘텐츠 제작 · 온라인 서비스 운영을 경험"
-      },
-      {
-        "k": "마크업 · SEO",
-        "d": "현 직장에서 콘텐츠 마케팅을 하며 웹페이지 마크업 · SEO 작업을 맡아 웹 서비스가 동작하는 구조에 흥미"
-      },
-      {
-        "k": "개발 직무 전환",
-        "d": "Classic ASP · MSSQL 유지보수부터 시작해 채용 · 면접 시스템 전반을 담당"
-      },
-      {
-        "k": "풀스택 확장",
-        "d": "NestJS · React · TypeScript · PostgreSQL로 레거시 전환과 신규 서비스 단독 구축"
-      }
-    ]
-  },
-  "timeline": [
-    {
-      "period": "2023.09 ~ 현재",
-      "title": "㈜ 커리어넷 연구소 · 선임연구원",
-      "org": "백엔드/서버 개발",
-      "desc": "입사 후 콘텐츠 마케팅 업무 중 마크업 · SEO를 계기로 개발 직무 전환 → 채용솔루션 유지보수 · 개선, 면접시스템 신규 개발, SaaS 채용솔루션 개발, 인재채움뱅크 레거시 전환"
-    },
-    {
-      "period": "2023.02 ~ 2023.05",
-      "title": "와이엠에스닷코 · 인턴",
-      "org": "국민취업지원제도 일경험 프로그램",
-      "desc": "개발 강의 영상 편집, 홍보영상 · 바우처 사업 지원영상 기획 · 촬영 · 편집"
-    },
-    {
-      "period": "2017.03 ~ 2023.02",
-      "title": "한국산업기술대학교 산업디자인공학과 졸업",
-      "org": "4년제 · 학점 3.44 / 4.5",
-      "desc": "졸업작품: 골프 1인 모빌리티 기획 및 디자인"
-    }
-  ],
-  "certs": [
-    {
-      "date": "2023.09",
-      "name": "웹디자인개발기능사",
-      "org": "한국산업인력공단"
-    },
-    {
-      "date": "2023.01",
-      "name": "GTQ(그래픽기술자격) 1급",
-      "org": "한국생산성본부"
-    },
-    {
-      "date": "2022.04",
-      "name": "컴퓨터그래픽기능사",
-      "org": "한국산업인력공단"
-    },
-    {
-      "date": "2022.04",
-      "name": "TOEIC 890",
-      "org": "영어"
-    },
-    {
-      "date": "2021.11",
-      "name": "CE교과 우수성적 시흥시의회의장상",
-      "org": "한국산업기술대학교"
-    },
-    {
-      "date": "2021.03",
-      "name": "GTQi(그래픽기술자격 일러스트) 1급",
-      "org": "한국생산성본부"
-    }
-  ],
-  "military": "육군 병장 만기전역 (2018.09 ~ 2020.04)",
-  "contactCopy": "사용자가 보는 화면과 그 뒤의 시스템을 함께 고민하는 개발자가 되겠습니다.",
-  "strengthTitle": "디자인을 이해하는 개발자, 화면부터 서버까지"
+    "timeline": [
+        {
+            "period": "2023.09 ~ 현재",
+            "title": "㈜ 커리어넷 연구소 · 선임연구원",
+            "org": "백엔드/서버 개발",
+            "desc": "입사 후 콘텐츠 마케팅 업무 중 마크업 · SEO를 계기로 개발 직무 전환 → 채용솔루션 유지보수 · 개선, 면접시스템 신규 개발, SaaS 채용솔루션 개발, 인재채움뱅크 레거시 전환"
+        },
+        {
+            "period": "2023.02 ~ 2023.05",
+            "title": "와이엠에스닷코 · 인턴",
+            "org": "국민취업지원제도 일경험 프로그램",
+            "desc": "개발 강의 영상 편집, 홍보영상 · 바우처 사업 지원영상 기획 · 촬영 · 편집"
+        },
+        {
+            "period": "2017.03 ~ 2023.02",
+            "title": "한국산업기술대학교 산업디자인공학과 졸업",
+            "org": "4년제 · 학점 3.44 / 4.5",
+            "desc": "졸업작품: 골프 1인 모빌리티 기획 및 디자인"
+        }
+    ],
+    "certs": [
+        {
+            "date": "2023.09",
+            "name": "웹디자인개발기능사",
+            "org": "한국산업인력공단"
+        },
+        {
+            "date": "2023.01",
+            "name": "GTQ(그래픽기술자격) 1급",
+            "org": "한국생산성본부"
+        },
+        {
+            "date": "2022.04",
+            "name": "컴퓨터그래픽기능사",
+            "org": "한국산업인력공단"
+        },
+        {
+            "date": "2022.04",
+            "name": "TOEIC 890",
+            "org": "영어"
+        },
+        {
+            "date": "2021.11",
+            "name": "CE교과 우수성적 시흥시의회의장상",
+            "org": "한국산업기술대학교"
+        },
+        {
+            "date": "2021.03",
+            "name": "GTQi(그래픽기술자격 일러스트) 1급",
+            "org": "한국생산성본부"
+        }
+    ],
+    "military": "육군 병장 만기전역 (2018.09 ~ 2020.04)",
+    "contactCopy": "사용자가 보는 화면과 그 뒤의 시스템을 함께 고민하는 개발자가 되겠습니다.",
+    "strengthTitle": "디자인을 이해하는 개발자, 화면부터 서버까지"
 }
