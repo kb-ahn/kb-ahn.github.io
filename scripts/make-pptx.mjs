@@ -85,7 +85,7 @@ function diagram(s, dg, x, y, w, h) {
 /* 1. COVER */
 {
   const s = base(true);
-  s.addText("PORTFOLIO 2026", { x: M, y: 1.7, w: 2.2, h: 0.36, fontFace: F, fontSize: 10, bold: true, color: C.light, align: "center", charSpacing: 3, shape: pptx.ShapeType.roundRect, rectRadius: 0.18, line: { color: C.light, width: 1 } });
+  s.addText(`PORTFOLIO ${new Date().getFullYear()}`, { x: M, y: 1.7, w: 2.2, h: 0.36, fontFace: F, fontSize: 10, bold: true, color: C.light, align: "center", charSpacing: 3, shape: pptx.ShapeType.roundRect, rectRadius: 0.18, line: { color: C.light, width: 1 } });
   const [l1, l2] = pf.heroCopy.split("\n");
   s.addText([{ text: l1, options: { color: C.white, breakLine: true } }, { text: l2, options: { color: C.light } }], { x: M, y: 2.3, w: 6.6, h: 1.4, fontFace: F, fontSize: 27, bold: true, margin: 0, valign: "top" });
   s.addText([{ text: pf.name + "  ", options: { fontSize: 24, bold: true, color: C.white } }, { text: pf.role, options: { fontSize: 11, color: C.mute } }], { x: M, y: 4.1, w: 6.6, h: 0.6, fontFace: F, margin: 0 });
